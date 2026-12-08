@@ -183,15 +183,6 @@
   <canvas id="confettiCanvas"></canvas>
 
   <!-- Notifikasi Toast -->
-  <div id="missionModal" class="hidden fixed inset-0 z-[70] flex items-end sm:items-center justify-center p-3 sm:p-6 bg-slate-900/70 backdrop-blur-sm no-print">
-    <div class="w-full max-w-2xl max-h-[92vh] overflow-y-auto rounded-3xl bg-white shadow-2xl border-4 border-amber-300 fx-slide">
-      <div class="sticky top-0 z-10 flex items-center justify-between gap-2 px-5 py-3 bg-gradient-to-r from-red-600 to-amber-500 text-white">
-        <div class="flex items-center gap-2"><span class="text-xl">🏃</span><span id="modalTitle" class="font-display font-bold text-sm sm:text-base">Misi 1</span></div>
-        <button type="button" onclick="tryCloseMissionModal()" class="w-8 h-8 rounded-xl bg-white/20 hover:bg-white/30 font-bold cursor-pointer" aria-label="Tutup">✕</button>
-      </div>
-      <div id="missionQuestionCard" class="p-5 sm:p-7"></div>
-    </div>
-  </div>
   <div id="toastBox" class="fixed top-20 right-4 z-[80] max-w-sm pointer-events-none transition-all duration-300 opacity-0 translate-y-2"></div>
 
   <!-- Header Navigasi Atas -->
@@ -344,7 +335,7 @@
             Melalui bahan ajar interaktif ini, kalian akan diajak mengenal tokoh-tokoh hebat bangsa Indonesia seperti <strong>Mohammad Yamin</strong>, <strong>Soepomo</strong>, dan <strong>Ir. Soekarno</strong>, serta mempelajari <strong>6 karakter teladan</strong> yang mereka tunjukkan saat merumuskan dasar negara: <em>jujur, berani, berjiwa besar, pantang menyerah, cinta tanah air dan bangsa, serta menghargai pendapat orang lain</em>.
           </p>
           <p>
-            Bahan ajar ini dilengkapi dengan cerita bergambar, kartu masalah musyawarah kelas, permainan edukatif memancing, Lembar Kerja Murid (LKM) digital, hingga petualangan evaluasi Garuda yang seru. Selamat belajar, berdiskusi dengan santun, dan jadilah generasi penerus bangsa yang berkarakter Pancasila!
+            Bahan ajar ini dilengkapi dengan cerita bergambar, kartu masalah musyawarah kelas, permainan edukatif memancing, Lembar Kerja Murid (LKM) digital, hingga soal evaluasi untuk mengecek pemahamanmu. Selamat belajar, berdiskusi dengan santun, dan jadilah generasi penerus bangsa yang berkarakter Pancasila!
           </p>
         </div>
 
@@ -428,7 +419,7 @@
                 <li class="flex gap-2.5 items-start"><span class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 shadow-xs flex items-center justify-center text-base">🎯</span><span class="pt-1">Baca <strong>Tujuan Pembelajaran</strong> agar kamu tahu kemampuan apa yang akan dicapai hari ini.</span></li>
                 <li class="flex gap-2.5 items-start"><span class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 shadow-xs flex items-center justify-center text-base">🔍</span><span class="pt-1">Amati <strong>gambar tokoh</strong> dan <strong>Kartu Masalah Kelas 4B</strong> dengan cermat, lalu diskusikan pertanyaan pemantik bersama teman.</span></li>
                 <li class="flex gap-2.5 items-start"><span class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 shadow-xs flex items-center justify-center text-base">🃏</span><span class="pt-1">Klik kartu tokoh perumus Pancasila untuk membaca kisah teladannya dan baliklah <strong>6 Kartu Karakter</strong> untuk memahami maknanya.</span></li>
-                <li class="flex gap-2.5 items-start"><span class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 shadow-xs flex items-center justify-center text-base">🎮</span><span class="pt-1">Mainkan <strong>Game Memancing</strong> bersama kelompokmu, isi <strong>LKM 1 & LKM 2</strong> dengan jujur, lalu taklukkan <strong>Misi Bintang Perumus Pancasila</strong> secara mandiri.</span></li>
+                <li class="flex gap-2.5 items-start"><span class="shrink-0 w-8 h-8 rounded-xl bg-white border border-slate-200 shadow-xs flex items-center justify-center text-base">🎮</span><span class="pt-1">Mainkan <strong>Game Memancing</strong> bersama kelompokmu, isi <strong>LKM 1 & LKM 2</strong> dengan jujur, lalu kerjakan <strong>Soal Evaluasi</strong> secara mandiri.</span></li>
               </ol>
             </div>
 
@@ -1064,9 +1055,9 @@
         <!-- Bar Header Evaluasi & Tombol Panel Guru / Cetak -->
         <div class="bg-white/95 rounded-3xl p-5 sm:p-7 shadow-md border-2 border-red-200 flex flex-wrap items-center justify-between gap-4">
           <div>
-            <span class="text-xs font-extrabold uppercase tracking-wider text-red-600">Halaman 12 • Asesmen Sumatif Interaktif</span>
-            <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">🌟 Misi Bintang Perumus Pancasila (8 Misi)</h2>
-            <p class="text-xs sm:text-sm text-slate-600">Larikan karaktermu di 3 jalur, lompati ▲ dan merunduk ▼ menghindari rintangan, kumpulkan koin 🪙, lalu sentuh <strong>Bintang Misi ⭐</strong> — soal muncul sebagai pop-up!</p>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-red-600">Halaman 12 • Evaluasi (Asesmen Sumatif)</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">📝 Soal Evaluasi: Karakter Para Perumus Pancasila</h2>
+            <p class="text-xs sm:text-sm text-slate-600">Kerjakan <strong>7 soal pilihan ganda</strong> dan <strong>1 soal uraian</strong> secara mandiri dan jujur. Setelah selesai, tekan tombol <strong>Kumpulkan Jawaban</strong> di bagian bawah.</p>
           </div>
           <div class="flex flex-wrap gap-2.5 no-print">
             <button type="button" onclick="window.print()" class="btn-3d px-4 py-2.5 rounded-2xl bg-slate-800 hover:bg-slate-900 text-white font-display font-bold text-xs sm:text-sm shadow-sm flex items-center gap-1.5 cursor-pointer">
@@ -1076,85 +1067,78 @@
           </div>
         </div>
 
-        <!-- Form Identitas Peserta sebelum Mulai Game -->
-        <div id="evalStartBox" class="bg-gradient-to-br from-red-600 via-orange-500 to-amber-500 rounded-3xl p-6 sm:p-8 text-white shadow-lg space-y-5">
-          <div class="max-w-2xl space-y-2">
-            <span class="px-3 py-1 rounded-full bg-yellow-300 text-red-950 font-display font-bold text-xs">🏁 Siap Berlari?</span>
-            <h3 class="font-display font-bold text-2xl sm:text-3xl">Masukkan Identitas Pelarimu!</h3>
-            <p class="text-xs sm:text-sm text-amber-50">
-              Kerjakan secara mandiri dan jujur. Karakter berlari sendiri di 3 jalur. Kamu yang mengatur: pindah jalur, melompat, dan merunduk untuk menghindari rintangan serta mengambil koin 🪙. Setiap kamu menyentuh <strong>Bintang Misi ⭐</strong>, soal muncul sebagai pop-up. Capai <strong>Sekolah 🏫</strong> pada Misi Final #8!
-            </p>
+        <!-- Identitas Murid -->
+        <div class="bg-white/95 rounded-3xl p-5 sm:p-7 shadow-md border-2 border-red-200 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900">Identitas Murid</h3>
+            <span id="evalProgress" class="px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 font-display font-bold text-xs sm:text-sm">✅ Terjawab: 0 / 8</span>
           </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl text-slate-900">
-            <input type="text" id="evalStudentName" placeholder="Nama Lengkap Murid..." class="px-4 py-3 rounded-2xl bg-white font-bold text-sm focus:outline-none" />
-            <input type="text" id="evalStudentClass" value="IV B" placeholder="Kelas (misal: IV B)" class="px-4 py-3 rounded-2xl bg-white font-bold text-sm focus:outline-none" />
-            <button type="button" onclick="startEval3DGame()" class="btn-3d px-6 py-3 rounded-2xl bg-yellow-300 hover:bg-yellow-200 text-red-950 font-display font-bold text-base shadow-md cursor-pointer">
-              🚀 Mulai Berlari!
-            </button>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-slate-900">
+            <input type="text" id="evalStudentName" placeholder="Nama Lengkap Murid..." class="px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 font-bold text-sm focus:outline-none focus:border-red-400" />
+            <input type="text" id="evalStudentClass" value="IV B" placeholder="Kelas (misal: IV B)" class="px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 font-bold text-sm focus:outline-none focus:border-red-400" />
           </div>
         </div>
 
-        <!-- Arena Game 3D & Kartu Soal Misi -->
-        <div id="evalArenaBox" class="hidden space-y-5">
-          <!-- HUD Status Pemain -->
-          <div class="bg-slate-900 text-white rounded-3xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 shadow-md">
-            <div class="flex items-center gap-3">
-              <span class="w-10 h-10 rounded-2xl bg-red-600 flex items-center justify-center text-xl">🧢</span>
-              <div>
-                <p id="hudPlayerName" class="font-display font-bold text-sm sm:text-base">Pelari Pancasila</p>
-                <p id="hudMissionStatus" class="text-xs text-amber-300 font-bold">Pos 1 dari 8 • Raih Bintang ⭐ untuk membuka soal!</p>
-              </div>
-            </div>
-            <div class="flex items-center gap-3">
-              <span id="hudRank" class="px-3.5 py-1.5 rounded-full bg-violet-500/20 border border-violet-400 text-violet-200 font-display font-bold text-xs sm:text-sm">Pelari Pemula 🐣</span>
-              <span id="hudCombo" class="hidden px-3.5 py-1.5 rounded-full bg-red-500/20 border border-red-400 text-red-200 font-display font-bold text-xs sm:text-sm">🔥 Combo x0</span>
-              <span id="hudCoins" class="px-3.5 py-1.5 rounded-full bg-amber-500/20 border border-amber-400 text-amber-300 font-display font-bold text-xs sm:text-sm">
-                🪙 Koin: 0
-              </span>
-              <span id="hudAnswered" class="px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400 text-emerald-300 font-display font-bold text-xs sm:text-sm">
-                ✅ Terjawab: 0 / 8
-              </span>
-            </div>
+        <!-- A. Pilihan Ganda -->
+        <div class="space-y-4">
+          <p class="font-display font-bold text-base sm:text-lg text-slate-900 px-1">A. Pilihan Ganda <span class="text-xs font-semibold text-slate-500">— Pilih satu jawaban yang paling benar!</span></p>
+          <div id="evalPgQuestions" class="space-y-4"></div>
+        </div>
+
+        <!-- B. Uraian -->
+        <div class="bg-white/95 rounded-3xl p-5 sm:p-7 shadow-md border-2 border-amber-200 space-y-4">
+          <p class="font-display font-bold text-base sm:text-lg text-slate-900">B. Uraian <span class="text-xs font-semibold text-slate-500">— Jawablah dengan jelas dan lengkap!</span></p>
+          <div class="bg-amber-50 rounded-2xl p-4 border border-amber-200 text-xs sm:text-sm text-slate-800 leading-relaxed">
+            <strong>8. Perhatikan cerita berikut!</strong><br />
+            “Dalam musyawarah memilih ketua kelas, <strong>Tia</strong> berkata, <em>‘Pokoknya aku yang harus jadi ketua!’</em> sambil memotong pembicaraan temannya. Sementara itu, <strong>Bayu</strong> mendengarkan pendapat temannya sampai selesai dan menerima hasil suara terbanyak walaupun bukan pilihannya.”<br />
+            <span class="text-red-700 font-bold">Tentukan perilaku Tia dan Bayu: sesuai atau tidak sesuai dengan karakter para perumus Pancasila! Tentukan sesuai/tidak sesuai, sebutkan karakternya, lalu tulis bukti dari cerita dan alasanmu secara terpisah!</span>
           </div>
 
-          <!-- Peta Pos Misi 1 - 8 -->
-          <div id="missionMapBar" class="grid grid-cols-4 sm:grid-cols-8 gap-2"></div>
-
-          <!-- Arena Misi Bintang Perumus Pancasila (Canvas, responsif) -->
-          <div class="relative rounded-3xl overflow-hidden border-4 border-sky-400 shadow-lg bg-sky-300 max-w-4xl mx-auto select-none">
-            <div id="threeContainer" class="w-full"></div>
-            <div class="ctrl-buttons absolute bottom-2 inset-x-2 flex items-end justify-between gap-2 pointer-events-none">
-              <button type="button" onpointerdown="moveLane(-1)" class="pointer-events-auto btn-3d w-14 h-12 rounded-2xl bg-gradient-to-b from-red-500 to-red-700 text-white font-display font-bold text-xl shadow-lg border-2 border-white cursor-pointer" aria-label="Pindah jalur kiri">◀</button>
-              <button type="button" onpointerdown="doJump()" class="pointer-events-auto btn-3d w-14 h-12 rounded-2xl bg-gradient-to-b from-amber-400 to-amber-600 text-white font-display font-bold text-xl shadow-lg border-2 border-white cursor-pointer" aria-label="Lompat">▲</button>
-              <button type="button" onpointerdown="doSlide()" class="pointer-events-auto btn-3d w-14 h-12 rounded-2xl bg-gradient-to-b from-sky-500 to-sky-700 text-white font-display font-bold text-xl shadow-lg border-2 border-white cursor-pointer" aria-label="Merunduk">▼</button>
-              <button type="button" onpointerdown="moveLane(1)" class="pointer-events-auto btn-3d w-14 h-12 rounded-2xl bg-gradient-to-b from-red-500 to-red-700 text-white font-display font-bold text-xl shadow-lg border-2 border-white cursor-pointer" aria-label="Pindah jalur kanan">▶</button>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+            <!-- Analisis Tia -->
+            <div class="p-4 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-2.5">
+              <h4 class="font-display font-bold text-base text-rose-900">Analisis Tokoh 1: Tia</h4>
+              <select id="essayTiaStatus" onchange="syncEssayDraft()" class="w-full px-3 py-2 rounded-xl bg-white border border-rose-200 font-bold">
+                <option value="">-- Sesuai / Tidak Sesuai --</option>
+                <option value="Sesuai" >Sesuai</option>
+                <option value="Tidak Sesuai" >Tidak Sesuai</option>
+              </select>
+              <input type="text" id="essayTiaKarakter" oninput="syncEssayDraft()" placeholder="Karakter terkait..." class="w-full px-3 py-2 rounded-xl bg-white border border-rose-200" />
+              <label class="block text-[11px] font-extrabold uppercase tracking-wide text-rose-800">📖 Bukti dari cerita</label>
+              <textarea id="essayTiaBukti" oninput="syncEssayDraft()" rows="2" placeholder="Kutip perilaku Tia dalam cerita..." class="w-full px-3 py-2 rounded-xl bg-white border border-rose-200"></textarea>
+              <label class="block text-[11px] font-extrabold uppercase tracking-wide text-rose-800">💭 Alasan</label>
+              <textarea id="essayTiaAlasan" oninput="syncEssayDraft()" rows="2" placeholder="Mengapa perilaku Tia sesuai / tidak sesuai?" class="w-full px-3 py-2 rounded-xl bg-white border border-rose-200"></textarea>
             </div>
-            <div id="flightStartOverlay" class="absolute inset-0 z-10 flex flex-col items-center justify-center gap-2 bg-slate-900/65 text-center p-3 overflow-auto">
-              <p class="text-4xl sm:text-5xl fx-float">🏃</p>
-              <h4 class="font-display font-bold text-xl sm:text-2xl text-white">Siap Berlari?</h4>
-              <div class="text-[11px] sm:text-sm text-sky-100 font-semibold max-w-2xl grid sm:grid-cols-2 gap-x-4 gap-y-1 text-left bg-white/10 rounded-2xl p-3">
-                <p>👆 <strong>Geser kiri / kanan</strong> (atau ketuk sisi layar) = pindah jalur</p>
-                <p>⬆️ <strong>Geser atas</strong> = lompati 🟨 palang kuning-hitam</p>
-                <p>⬇️ <strong>Geser bawah</strong> = merunduk di bawah 🟥 palang merah-putih</p>
-                <p>🚧 <strong>Kotak merah besar</strong> = pindah jalur, jangan ditabrak</p>
-                <p>🪙 <strong>Koin</strong> = ambil (+1) &nbsp;•&nbsp; ⭐ <strong>Bintang Misi</strong> = sentuh, soal muncul</p>
-                <p>⚡ <strong>Makin lama makin cepat</strong> &nbsp;•&nbsp; 🏫 <strong>Sekolah</strong> = garis akhir</p>
-                <p class="sm:col-span-2 text-[11px] text-sky-200">Di komputer: tombol panah atau W A S D. 📱 Di HP/tablet cukup sentuh &amp; geser langsung di layar (tegak maupun miring).</p>
-              </div>
-              <button type="button" onclick="startFlight()" class="btn-3d fx-pulse px-8 py-3.5 rounded-2xl bg-gradient-to-r from-red-600 to-amber-500 text-white font-display font-bold text-lg shadow-lg border-2 border-white cursor-pointer">▶ MULAI BERLARI!</button>
+
+            <!-- Analisis Bayu -->
+            <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2.5">
+              <h4 class="font-display font-bold text-base text-emerald-900">Analisis Tokoh 2: Bayu</h4>
+              <select id="essayBayuStatus" onchange="syncEssayDraft()" class="w-full px-3 py-2 rounded-xl bg-white border border-emerald-200 font-bold">
+                <option value="">-- Sesuai / Tidak Sesuai --</option>
+                <option value="Sesuai" >Sesuai</option>
+                <option value="Tidak Sesuai" >Tidak Sesuai</option>
+              </select>
+              <input type="text" id="essayBayuKarakter" oninput="syncEssayDraft()" placeholder="Karakter terkait..." class="w-full px-3 py-2 rounded-xl bg-white border border-emerald-200" />
+              <label class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-800">📖 Bukti dari cerita</label>
+              <textarea id="essayBayuBukti" oninput="syncEssayDraft()" rows="2" placeholder="Kutip perilaku Bayu dalam cerita..." class="w-full px-3 py-2 rounded-xl bg-white border border-emerald-200"></textarea>
+              <label class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-800">💭 Alasan</label>
+              <textarea id="essayBayuAlasan" oninput="syncEssayDraft()" rows="2" placeholder="Mengapa perilaku Bayu sesuai / tidak sesuai?" class="w-full px-3 py-2 rounded-xl bg-white border border-emerald-200"></textarea>
             </div>
           </div>
+        </div>
+
+        <div class="no-print flex justify-end">
+          <button type="button" onclick="finishEvaluation()" class="btn-3d px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-display font-bold text-sm sm:text-base shadow-md cursor-pointer">✅ Kumpulkan Jawaban</button>
         </div>
 
         <!-- Hasil Akhir Murid (Tanpa Membocorkan Kunci Jawaban) -->
         <div id="evalResultSummary" class="hidden bg-gradient-to-br from-emerald-600 to-teal-700 rounded-3xl p-6 sm:p-8 text-white shadow-lg space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-4">
             <div class="space-y-1">
-              <span class="px-3 py-1 rounded-full bg-yellow-300 text-emerald-950 font-display font-bold text-xs">🏆 Misi Tuntas!</span>
-              <h3 class="font-display font-bold text-2xl sm:text-3xl">Selamat, Kamu Sampai di Sekolah!</h3>
+              <span class="px-3 py-1 rounded-full bg-yellow-300 text-emerald-950 font-display font-bold text-xs">✅ Evaluasi Terkumpul!</span>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl">Terima kasih, jawabanmu sudah tersimpan!</h3>
               <p id="evalStudentReceipt" class="text-xs sm:text-sm text-emerald-100"></p>
-              <p id="evalRewardText" class="text-sm font-bold text-yellow-200 pt-1"></p>
+              
             </div>
             <div class="bg-white text-slate-900 rounded-2xl px-6 py-4 text-center shadow-md">
               <p class="text-xs font-extrabold uppercase text-slate-500">Skor Pilihan Ganda (No. 1–7)</p>
@@ -1275,7 +1259,7 @@
 
           <div>
             <label class="block font-bold text-slate-800 mb-1">1. Bagian kegiatan mana yang paling menyenangkan hari ini?</label>
-            <input type="text" id="refQ1" placeholder="Contoh: Saat bermain Game Memancing dan Misi Bintang Perumus Pancasila..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200" />
+            <input type="text" id="refQ1" placeholder="Contoh: Saat bermain Game Memancing dan mengerjakan Soal Evaluasi..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200" />
           </div>
 
           <div>
@@ -1433,7 +1417,7 @@
       { id: 9, title: "Materi 2: 6 Karakter", subtitle: "Kartu Flip & Simulasi Sikap", icon: "🌟", color: "bg-emerald-100 text-emerald-700" },
       { id: 10, title: "Game Memancing", subtitle: "Permainan Interaktif Kelompok", icon: "🎣", color: "bg-sky-100 text-sky-700" },
       { id: 11, title: "LKM Digital", subtitle: "LKM 1 & LKM 2 Kelompok", icon: "📝", color: "bg-teal-100 text-teal-700" },
-      { id: 12, title: "Evaluasi Misi Bintang & Panel Guru", subtitle: "Misi Bintang Perumus Pancasila", icon: "🍄", color: "bg-red-100 text-red-700" },
+      { id: 12, title: "Evaluasi & Panel Guru", subtitle: "Soal Pilihan Ganda & Uraian", icon: "📝", color: "bg-red-100 text-red-700" },
       { id: 13, title: "Rangkuman & Glosarium", subtitle: "Intisari & Kamus Istilah", icon: "📚", color: "bg-blue-100 text-blue-700" },
       { id: 14, title: "Refleksi Diri", subtitle: "Catatan & Sertifikat Bintang", icon: "🪞", color: "bg-pink-100 text-pink-700" }
     ];
@@ -1814,7 +1798,6 @@
 
     function goToPage(pageIdx) {
       if (pageIdx < 0 || pageIdx >= totalPages) return;
-      if (typeof closeMissionModal === "function") closeMissionModal();
       currentPage = pageIdx;
       visitedPages.add(pageIdx);
 
@@ -1848,9 +1831,6 @@
       if (nextBtn) nextBtn.disabled = pageIdx === totalPages - 1;
 
       if (pageIdx === 3) renderTocCards();
-      if (pageIdx === 12 && evalGameStarted) {
-        setTimeout(resizeThreeStage, 80);
-      }
 
       window.scrollTo({ top: 0, behavior: "smooth" });
       playChime("click");
@@ -2255,627 +2235,40 @@
       showToast("📋 Ringkasan LKM disalin ke clipboard!", "bg-slate-900 text-white");
     }
 
-    // ==================== 7. EVALUASI 3D ALA SUPER MARIO BROS & PANEL GURU ====================
-    let evalGameStarted = false;
-    let evalCurrentPos = 0; // 0..7 (8 pos misi)
-    let evalBlockOpened = Array(8).fill(false);
+    // ==================== 7. EVALUASI (SOAL BIASA) & PANEL GURU ====================
     let evalUserChoices = {}; // { 1: 'A', ..., 7: 'D' }
+    let evalSubmitted = false;
     let evalEssayAnswers = {
-      tiaStatus: "",
-      tiaKarakter: "",
-      tiaBukti: "",
-      tiaAlasan: "",
-      bayuStatus: "",
-      bayuKarakter: "",
-      bayuBukti: "",
-      bayuAlasan: ""
+      tiaStatus: "", tiaKarakter: "", tiaBukti: "", tiaAlasan: "",
+      bayuStatus: "", bayuKarakter: "", bayuBukti: "", bayuAlasan: ""
     };
-    let evalCoins = 0;
 
-    // ===== ARENA: LARI TELADAN PANCASILA — ala Subway Surfers (Canvas 2D, 3 jalur) =====
-    let cv, cx2, tick = 0, dist = 0, laneTarget = 0, laneX = 0, jumpH = 0, jumpV = 0, slideT = 0, heroHurt = 0, shake = 0;
-    let flightStarted = false, countdown = 0, resumeDelay = 0;
-    let modalOpen = false, modalMission = 0, evalFinished = false, evalDodged = 0;
-    let coinsArr = [], obstacles = [], stars = [], pops = [], sparks = [];
-    let runPh = 0;
-    let evalStreak = 0, evalHits = 0, evalQOpenedAt = {}, evalNotes = {};
-    const SP = 1300, BASE_SPEED = 10, SPEED_GAIN = 1.0, TOTAL_DIST = 8 * SP, VIEW = 1300, FOCAL = 260, BONUS_SECONDS = 15;
-    const LANE_NAMES = { "-1": "KIRI", "0": "TENGAH", "1": "KANAN" };
-    const SCENERY = ["🌳", "🌴", "🏠", "🏢", "🌳", "🏘️", "🌲"];
-    const SILA_BADGES = ["⭐", "🔥", "🤝", "🗣️", "⚖️", "🌾", "🇮🇩", "🏫"];
-    const CHEERS = [
-      "Bangga padamu! 🦅", "Pilihan berani! Terus berlari! 🚀", "Mantap! Misi berikutnya menunggu! ✨",
-      "Kamu hebat, Pelari Pancasila! 🌟", "Kamu makin kuat! 💪", "Keren! Ayo lanjut lagi! ⭐"
-    ];
-    function getRank() {
-      if (evalCoins >= 110) return "Juara Pancasila 👑";
-      if (evalCoins >= 70) return "Pelari Perkasa 🏅";
-      if (evalCoins >= 30) return "Pelari Gesit 👟";
-      return "Pelari Pemula 🐣";
-    }
-    function updateHud() {
-      const hc = document.getElementById("hudCoins"); if (hc) hc.textContent = `🪙 Koin: ${evalCoins}`;
-      const hr = document.getElementById("hudRank"); if (hr) hr.textContent = getRank();
-      const hb = document.getElementById("hudCombo");
-      if (hb) { hb.textContent = `🔥 Combo x${evalStreak}`; hb.classList.toggle("hidden", evalStreak < 2); }
-    }
-    function mixHex(a, b, t) {
-      t = Math.max(0, Math.min(1, t));
-      const p = h => [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16)), A = p(a), B = p(b);
-      return "rgb(" + A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(",") + ")";
-    }
-    function rnd(seed) {
-      let t = seed + 0x6D2B79F5; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61);
-      return ((t ^ t >>> 14) >>> 0) / 4294967296;
-    }
-    function buildWorld() {
-      stars = []; obstacles = []; coinsArr = [];
-      const lanes = [-1, 0, 1], types = ["block", "low", "high"];
-      for (let i = 0; i < 8; i++) {
-        stars.push({ a: (i + 1) * SP, lane: i === 7 ? 0 : lanes[Math.floor(rnd(i * 11 + 3) * 3)] });
-        const a0 = i * SP, rows = [];
-        for (let j = 0; j < 4; j++) {
-          const a = a0 + SP * (0.16 + 0.12 * j) + rnd(i * 5 + j) * 30;
-          const lane = lanes[Math.floor(rnd(i * 17 + j * 3 + 1) * 3)];
-          const type = types[Math.floor(rnd(i * 19 + j * 7 + 2) * 3)];
-          rows.push({ a, lane }); obstacles.push({ a, lane, type, hit: false, passed: false });
-        }
-        rows.forEach((r, j) => {
-          const nxt = rows[j + 1], avoid = [r.lane, nxt ? nxt.lane : r.lane];
-          let free = lanes.filter(l => !avoid.includes(l));
-          if (!free.length) free = lanes.filter(l => l !== r.lane);
-          const cl = free[Math.floor(rnd(i * 23 + j) * free.length)];
-          for (let n = 0; n < 5; n++) coinsArr.push({ a: r.a + 90 + n * 38, lane: cl, j: n, got: false });
-        });
-      }
-    }
-    function isPlaying() { return evalGameStarted && flightStarted && !modalOpen && !evalFinished && countdown <= 0 && resumeDelay <= 0; }
-    function moveLane(dir) {
-      if (!isPlaying()) return;
-      const nl = Math.max(-1, Math.min(1, laneTarget + dir));
-      if (nl !== laneTarget) { laneTarget = nl; playChime("click"); }
-    }
-    function doJump() { if (!isPlaying() || jumpH > 0) return; jumpV = 7.7; jumpH = 0.01; slideT = 0; playChime("jump"); }
-    function doSlide() { if (!isPlaying()) return; if (jumpH > 0) { jumpV = Math.min(jumpV, -4); return; } slideT = 45; playChime("click"); }
-    function laneW() { return Math.min(cv.width * 0.27, cv.height * 0.3); }
-    function heroScreen() { return { x: cv.width / 2 + laneX * laneW(), y: cv.height * 0.72 }; }
-
-    function initArena() {
-      const box = document.getElementById("threeContainer");
-      if (!box || cv) return;
-      cv = document.createElement("canvas");
-      cv.style.cssText = "width:100%;height:100%;display:block;touch-action:none";
-      box.appendChild(cv); cx2 = cv.getContext("2d");
-      let ptr = null;
-      cv.addEventListener("pointerdown", e => { ptr = { x: e.clientX, y: e.clientY, moved: false }; try { cv.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); });
-      cv.addEventListener("pointermove", e => {
-        if (!ptr) return;
-        const dx = e.clientX - ptr.x, dy = e.clientY - ptr.y;
-        if (Math.max(Math.abs(dx), Math.abs(dy)) > 22) {
-          ptr.moved = true;
-          if (Math.abs(dx) > Math.abs(dy)) moveLane(dx > 0 ? 1 : -1); else if (dy < 0) doJump(); else doSlide();
-          ptr.x = e.clientX; ptr.y = e.clientY; // boleh geser berulang tanpa mengangkat jari
-        }
-      });
-      cv.addEventListener("pointerup", e => {
-        if (ptr && !ptr.moved) { const r = cv.getBoundingClientRect(); moveLane((e.clientX - r.left) < r.width / 2 ? -1 : 1); }
-        ptr = null;
-      });
-      cv.addEventListener("pointercancel", () => { ptr = null; });
-      buildWorld(); resizeThreeStage(); loopArena();
-    }
-    function resizeThreeStage() {
-      const box = document.getElementById("threeContainer");
-      if (cv && box && box.clientWidth) { cv.width = box.clientWidth; cv.height = box.clientHeight; }
-    }
-    window.addEventListener("resize", resizeThreeStage);
-
-    function drawRunner(g, x, y, s) {
-      const jumping = jumpH > 0, sliding = slideT > 0, ph = runPh, sn = Math.sin(ph);
-      const rr = (a, b, w, hh, r) => { g.beginPath(); g.moveTo(a + r, b); g.arcTo(a + w, b, a + w, b + hh, r); g.arcTo(a + w, b + hh, a, b + hh, r); g.arcTo(a, b + hh, a, b, r); g.arcTo(a, b, a + w, b, r); g.closePath(); g.fill(); };
-      g.save();
-      g.translate(x, y - ((jumping || sliding) ? 0 : Math.abs(sn) * 3 * s));
-      g.scale(s, s * (sliding ? 0.55 : 1));
-      g.rotate(Math.max(-0.3, Math.min(0.3, (laneTarget - laneX) * 0.35)));
-      [-1, 1].forEach(sg => {
-        const lift = jumping ? 10 : (sliding ? 0 : Math.max(0, sg * sn) * 13), spread = jumping ? sg * 4 : 0;
-        g.save(); g.translate(sg * 8 + spread, -40);
-        g.fillStyle = "#dc2626"; rr(-6.5, 0, 13, 16, 4);
-        g.fillStyle = "#f1c27d"; rr(-4, 13, 8, 22 - lift, 3);
-        g.fillStyle = "#fff"; rr(-5.5, 32 - lift, 11, 7, 3);
-        g.fillStyle = "#1f2937"; rr(-5.5, 37 - lift, 11, 3, 1.5);
-        g.restore();
-      });
-      g.save(); g.rotate(jumping ? 0 : sn * 0.04);
-      g.fillStyle = "#ffffff"; rr(-17, -78, 34, 40, 8);
-      g.fillStyle = "#dc2626"; rr(-17, -44, 34, 6, 2);
-      g.fillStyle = "#f59e0b"; rr(-13, -75, 26, 31, 7);
-      g.fillStyle = "#b45309"; rr(-9, -62, 18, 11, 4);
-      g.fillStyle = "#fde68a"; g.fillRect(-9, -70, 18, 3);
-      [-1, 1].forEach(sg => {
-        g.save(); g.translate(sg * 21, -74);
-        g.rotate(jumping ? -sg * 2.6 : sg * 0.12 - sg * sn * 0.5);
-        g.fillStyle = "#ffffff"; rr(-4.5, -2, 9, 14, 4);
-        g.fillStyle = "#f1c27d"; rr(-3.5, 10, 7, 14, 3);
-        g.beginPath(); g.arc(0, 26, 4.5, 0, 7); g.fill();
-        g.restore();
-      });
-      g.restore();
-      g.fillStyle = "#f1c27d"; rr(-5, -85, 10, 9, 3);
-      g.beginPath(); g.arc(-14, -93, 3.5, 0, 7); g.arc(14, -93, 3.5, 0, 7); g.fill();
-      g.fillStyle = "#f1c27d"; g.beginPath(); g.arc(0, -94, 14, 0, 7); g.fill();
-      g.fillStyle = "#2b1a10"; g.beginPath(); g.arc(0, -96, 15, Math.PI * 0.02, Math.PI * 0.98, true); g.lineTo(-13.5, -90); g.quadraticCurveTo(0, -80, 13.5, -90); g.closePath(); g.fill();
-      g.beginPath(); g.arc(0, -96, 14.5, 0, 7); g.fill();
-      g.restore();
-    }
-
-    function loopArena() {
-      requestAnimationFrame(loopArena);
-      if (!cv || !cv.width) return;
-      const W = cv.width, H = cv.height, k = Math.min(W / 400, H / 500), g = cx2, LW = laneW(), hz = H * 0.3, hy = H * 0.72;
-      const proj = (d, lane) => { const f = FOCAL / (FOCAL + d); return { f, x: W / 2 + lane * LW * f, y: hz + (hy - hz) * f }; };
-      tick++;
-      if (flightStarted && !modalOpen) { if (countdown > 0) countdown--; else if (resumeDelay > 0) resumeDelay--; }
-      const paused = !isPlaying();
-      const target = stars[Math.min(evalCurrentPos, 7)];
-      let approaching = false;
-      // kecepatan makin lama makin cepat (x1.0 di awal -> sekitar x2.0 menjelang sekolah)
-      const sf = 1 + SPEED_GAIN * Math.min(1, dist / TOTAL_DIST);
-      let speed = BASE_SPEED * sf;
-
-      if (!paused) {
-        const toStar = target.a - dist;
-        if (!evalBlockOpened[evalCurrentPos]) {
-          if (toStar < -60) { const ls = [-1, 0, 1]; target.a = dist + 750; target.lane = evalCurrentPos === 7 ? 0 : ls[Math.floor(Math.random() * 3)]; pops.push({ x: cv.width / 2, y: cv.height * 0.35, life: 80, max: 80, text: "Misi terlewat, muncul lagi! 🔁", color: "220,38,38" }); }
-          else if (toStar < 520) {
-            approaching = true;
-            // misi terakhir: otomatis ke pintu sekolah (jalur tengah) & melambat saat tiba
-            if (evalCurrentPos === 7) { laneTarget = 0; if (toStar < 260) speed = BASE_SPEED * Math.max(0.45, toStar / 260); }
-          }
-        } else speed = 0;
-        dist += speed; runPh += 0.3 * (speed / BASE_SPEED);
-        if (heroHurt > 0) heroHurt--;
-        if (shake > 0) shake--;
-        // fisika lompat & merunduk
-        if (jumpH > 0) { jumpH += jumpV * sf; jumpV -= 0.30 * sf; if (jumpH <= 0) { jumpH = 0; jumpV = 0; } }
-        if (slideT > 0) slideT = Math.max(0, slideT - sf);
-      }
-      laneX += (laneTarget - laneX) * 0.18;
-      const hs = heroScreen();
-
-      if (!paused) {
-        // koin
-        coinsArr.forEach(c => {
-          if (c.got) return;
-          const d = c.a - dist;
-          if (Math.abs(d) < 22 && Math.abs(laneX - c.lane) < 0.55) {
-            c.got = true; evalCoins += 1; updateHud(); playChime("coin");
-            sparks.push({ x: hs.x, y: hs.y - 30 * k, vx: 0, vy: -2, life: 20 });
-          }
-        });
-        // rintangan
-        obstacles.forEach(o => {
-          const d = o.a - dist;
-          if (!o.hit && !heroHurt && Math.abs(d) < 24 && Math.abs(laneX - o.lane) < 0.55) {
-            const clear = o.type === "low" ? jumpH > 30 : (o.type === "high" ? (slideT > 0 && jumpH <= 0) : false);
-            if (!clear) {
-              o.hit = true; heroHurt = 60; shake = 14; evalHits++;
-              const lost = Math.min(evalCoins, 3); evalCoins -= lost; updateHud();
-              pops.push({ x: hs.x, y: hs.y - 70 * k, life: 55, max: 55, text: lost ? `Aduh! -${lost} 🪙` : "Aduh!", color: "220,38,38" });
-              for (let i = 0; i < 12; i++) sparks.push({ x: hs.x, y: hs.y - 20 * k, vx: (Math.random() - .5) * 6, vy: (Math.random() - 1) * 5, life: 30 });
-              playChime("oops");
-            }
-          }
-          if (!o.passed && d < -40) {
-            o.passed = true;
-            if (!o.hit) {
-              evalDodged++; evalCoins += 1; updateHud();
-              pops.push({ x: hs.x, y: hs.y - 80 * k, life: 45, max: 45, text: "Lolos! +1 🪙", color: "21,128,61" });
-            }
-          }
-        });
-        // Bintang Misi: harus disentuh sendiri oleh murid
-        if (!evalBlockOpened[evalCurrentPos]) {
-          const d = target.a - dist;
-          if (Math.abs(d) < 45 && Math.abs(laneX - target.lane) < 0.6) onStarReached(evalCurrentPos);
-        }
-        if (tick % 4 === 0) sparks.push({ x: hs.x + (Math.random() - .5) * 20 * k, y: hs.y + 4 * k, vx: (Math.random() - .5) * 0.5, vy: 1 + Math.random(), life: 18, c: "255,255,255" });
-        if (tick % 20 === 0) {
-          const st = document.getElementById("hudMissionStatus");
-          if (st) st.textContent = evalBlockOpened[7]
-            ? "Sekolah tercapai! Klik 🏫 Final di peta untuk membuka soal."
-            : (approaching ? `Bintang Misi ${evalCurrentPos + 1} ada di jalur ${LANE_NAMES[target.lane]}! Pindah ke sana ⭐`
-              : `Menuju Misi ${Math.min(evalCurrentPos + 1, 8)} dari 8 • Jarak ${Math.round(dist / 10)} m`);
-        }
-      }
-
-      // ===== GAMBAR =====
-      const t = Math.min(1, dist / TOTAL_DIST);
-      g.save();
-      if (shake > 0) g.translate((Math.random() - .5) * 8, (Math.random() - .5) * 8);
-      const sky = g.createLinearGradient(0, 0, 0, hz + 10);
-      sky.addColorStop(0, mixHex("#38bdf8", "#1e1b4b", t));
-      sky.addColorStop(1, mixHex("#bae6fd", "#fb923c", t));
-      g.fillStyle = sky; g.fillRect(-10, -10, W + 20, hz + 20);
-      if (t > 0.3) for (let i = 0; i < 30; i++) {
-        g.fillStyle = `rgba(255,255,255,${(t - 0.3) * 1.3 * (0.4 + 0.6 * Math.sin(tick / 16 + i))})`;
-        g.beginPath(); g.arc((i * 97) % W, (i * 41) % (hz - 10), 1.5 * k, 0, 7); g.fill();
-      }
-      g.fillStyle = mixHex("#fde047", "#fb7185", t); g.beginPath(); g.arc(W * 0.78, hz - 40 * k - (1 - t) * 20 * k, 28 * k, 0, 7); g.fill();
-      g.fillStyle = mixHex("#7dd3a8", "#6d28d9", t * 0.8);
-      for (let i = -1; i < 6; i++) { const x = i * 110 * k; g.beginPath(); g.moveTo(x, hz); g.lineTo(x + 55 * k, hz - 60 * k); g.lineTo(x + 110 * k, hz); g.fill(); }
-      g.fillStyle = mixHex("#86efac", "#3b0764", t * 0.75); g.fillRect(-10, hz, W + 20, H - hz + 10);
-      // jalan
-      const fb = (H - hz) / (hy - hz);
-      g.fillStyle = mixHex("#64748b", "#1e293b", t * 0.8);
-      g.beginPath(); g.moveTo(W / 2, hz); g.lineTo(W / 2 + 1.5 * LW * fb, H + 5); g.lineTo(W / 2 - 1.5 * LW * fb, H + 5); g.closePath(); g.fill();
-      const quad = (d1, d2, l1, l2) => {
-        const a = proj(d1, l1), b = proj(d1, l2), c = proj(d2, l2), e = proj(d2, l1);
-        g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.lineTo(c.x, c.y); g.lineTo(e.x, e.y); g.closePath(); g.fill();
-      };
-      // bantalan rel (memberi kesan bergerak)
-      g.fillStyle = "rgba(15,23,42,.22)";
-      const off = ((dist % 90) + 90) % 90;
-      for (let n = -2; n < VIEW / 90 + 1; n++) { const d1 = n * 90 - off; if (d1 + 28 > -120 && d1 < VIEW) quad(Math.max(d1, -120), d1 + 28, -1.5, 1.5); }
-      // sorot jalur Bintang Misi
-      if (approaching && !evalBlockOpened[evalCurrentPos]) {
-        g.fillStyle = `rgba(250,204,21,${0.18 + 0.12 * Math.sin(tick / 8)})`;
-        quad(-120, VIEW, target.lane - 0.5, target.lane + 0.5);
-      }
-      // marka jalur
-      g.fillStyle = "rgba(255,255,255,.75)";
-      const off2 = ((dist % 140) + 140) % 140;
-      for (let n = -1; n < VIEW / 140 + 1; n++) { const d1 = n * 140 - off2; if (d1 + 60 > -120 && d1 < VIEW) for (const l of [-0.5, 0.5]) { const a = Math.max(d1, -120); const p1 = proj(a, l), p2 = proj(d1 + 60, l); const w1 = 4 * k * p1.f, w2 = 4 * k * p2.f; g.beginPath(); g.moveTo(p1.x - w1, p1.y); g.lineTo(p1.x + w1, p1.y); g.lineTo(p2.x + w2, p2.y); g.lineTo(p2.x - w2, p2.y); g.closePath(); g.fill(); } }
-      g.fillStyle = "#e2e8f0"; for (const l of [-1.5, 1.5]) { const p1 = proj(-120, l), p2 = proj(VIEW, l); g.beginPath(); g.moveTo(p1.x - 5 * k * p1.f, p1.y); g.lineTo(p1.x + 5 * k * p1.f, p1.y); g.lineTo(p2.x + 5 * k * p2.f, p2.y); g.lineTo(p2.x - 5 * k * p2.f, p2.y); g.closePath(); g.fill(); }
-
-      // daftar objek dari jauh ke dekat
-      const items = [];
-      coinsArr.forEach(c => { if (c.got) return; const d = c.a - dist; if (d > -100 && d < VIEW) items.push({ ty: "c", d, o: c }); });
-      obstacles.forEach(o => { const d = o.a - dist; if (d > -120 && d < VIEW) items.push({ ty: "o", d, o }); });
-      stars.forEach((s, i) => { const d = s.a - dist; if (d > -120 && d < VIEW) items.push({ ty: "s", d, o: s, i }); });
-      const base = Math.floor(dist / 200);
-      for (let n = -1; n <= Math.ceil(VIEW / 200); n++) { const idx = base + n; for (const side of [-1, 1]) for (const row of [0, 1]) items.push({ ty: "sc", d: idx * 200 - dist, idx: idx + row * 53, side, row }); }
-      { const bd = stars[7].a + 80 - dist; if (bd > -150 && bd < VIEW) items.push({ ty: "b", d: bd }); }
-      items.push({ ty: "h", d: 0 });
-      items.sort((a, b) => b.d - a.d);
-
-      const hurtBlink = heroHurt > 0 && tick % 6 < 3;
-      items.forEach(it => {
-        const d = it.d, fade = Math.max(0, Math.min(1, (VIEW - d) / 300));
-        g.globalAlpha = fade;
-        if (it.ty === "sc") {
-          const l = it.side * (2.3 + (it.row || 0) * 1.7 + rnd(it.idx * 5 + it.side + 9) * 0.6), p = proj(d, l);
-          g.font = `${(70 + (Math.abs(it.idx) % 3) * 12) * k * p.f}px serif`; g.textAlign = "center"; g.textBaseline = "alphabetic";
-          g.fillText(SCENERY[Math.abs(it.idx * 7 + (it.side > 0 ? 3 : 0)) % SCENERY.length], p.x, p.y);
-        } else if (it.ty === "c") {
-          const p = proj(d, it.o.lane), r = 10 * k * p.f;
-          g.fillStyle = "#facc15"; g.strokeStyle = "#b45309"; g.lineWidth = Math.max(1, 2 * p.f);
-          g.beginPath(); g.ellipse(p.x, p.y - 26 * k * p.f, Math.abs(Math.cos(tick / 14 + it.o.j)) * r + 1.5 * p.f, r, 0, 0, 7); g.fill(); g.stroke();
-        } else if (it.ty === "o") {
-          const o = it.o, p = proj(d, o.lane), kf = k * p.f, w = LW * 0.78 * p.f;
-          g.globalAlpha = fade * (o.hit ? 0.4 : 1);
-          if (o.type === "block") {
-            const h = 80 * kf, p2 = proj(d + 60, o.lane), w2 = LW * 0.78 * p2.f, h2 = 80 * k * p2.f, sg = o.lane < 0 ? 1 : (o.lane > 0 ? -1 : 0);
-            if (sg) { g.fillStyle = "#991b1b"; g.beginPath(); g.moveTo(p.x + sg * w / 2, p.y); g.lineTo(p.x + sg * w / 2, p.y - h); g.lineTo(p2.x + sg * w2 / 2, p2.y - h2); g.lineTo(p2.x + sg * w2 / 2, p2.y); g.closePath(); g.fill(); }
-            g.fillStyle = "#fca5a5"; g.beginPath(); g.moveTo(p.x - w / 2, p.y - h); g.lineTo(p.x + w / 2, p.y - h); g.lineTo(p2.x + w2 / 2, p2.y - h2); g.lineTo(p2.x - w2 / 2, p2.y - h2); g.closePath(); g.fill();
-            g.fillStyle = "#dc2626"; g.fillRect(p.x - w / 2, p.y - h, w, h);
-            g.fillStyle = "#fff"; g.fillRect(p.x - w / 2, p.y - h * 0.5, w, h * 0.1);
-            g.fillStyle = "#bae6fd"; g.fillRect(p.x - w * 0.36, p.y - h * 0.9, w * 0.3, h * 0.28); g.fillRect(p.x + w * 0.06, p.y - h * 0.9, w * 0.3, h * 0.28);
-            if (d < 400 && d > 20 && Math.abs(laneX - o.lane) < 0.6) { g.fillStyle = "rgba(15,23,42,.85)"; g.fillRect(p.x - 52 * kf, p.y - h - 26 * kf, 104 * kf, 20 * kf); g.fillStyle = "#fde047"; g.font = `bold ${11 * kf}px Fredoka, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("◀ PINDAH JALUR ▶", p.x, p.y - h - 16 * kf); }
-          } else {
-            const high = o.type === "high", ph = (high ? 100 : 30) * kf;
-            g.fillStyle = "#475569"; g.fillRect(p.x - w / 2, p.y - ph, 6 * kf, ph); g.fillRect(p.x + w / 2 - 6 * kf, p.y - ph, 6 * kf, ph);
-            const by = high ? p.y - ph : p.y - ph, bh = (high ? 26 : 14) * kf, n = 8;
-            for (let s = 0; s < n; s++) { g.fillStyle = s % 2 ? (high ? "#fff" : "#0f172a") : (high ? "#dc2626" : "#facc15"); g.fillRect(p.x - w / 2 + s * w / n, by, w / n + 1, bh); }
-            if (d < 400 && d > 20 && Math.abs(laneX - o.lane) < 0.6) { g.fillStyle = "rgba(15,23,42,.85)"; g.fillRect(p.x - 52 * kf, by - 26 * kf, 104 * kf, 20 * kf); g.fillStyle = "#fde047"; g.font = `bold ${11 * kf}px Fredoka, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(high ? "▼ MERUNDUK!" : "▲ LOMPAT!", p.x, by - 16 * kf); }
-          }
-        } else if (it.ty === "b") {
-          // GEDUNG SEKOLAH di ujung jalan (pintu tepat di jalur tengah)
-          const p = proj(d, 0), kf = k * p.f, bw = LW * 3.7 * p.f, bh = 230 * kf, x0 = p.x - bw / 2, yb = p.y;
-          g.fillStyle = "rgba(0,0,0,.22)"; g.fillRect(x0 - 6 * kf, yb - 4 * kf, bw + 12 * kf, 12 * kf);
-          g.fillStyle = "#fef3c7"; g.fillRect(x0, yb - bh, bw, bh);
-          g.fillStyle = "#fcd34d"; g.fillRect(x0, yb - bh * 0.1, bw, bh * 0.1);
-          g.fillStyle = "#b91c1c"; g.beginPath(); g.moveTo(x0 - 14 * kf, yb - bh); g.lineTo(x0 + bw + 14 * kf, yb - bh); g.lineTo(x0 + bw - 18 * kf, yb - bh - 42 * kf); g.lineTo(x0 + 18 * kf, yb - bh - 42 * kf); g.closePath(); g.fill();
-          g.fillStyle = "#fffbeb"; g.fillRect(p.x - bw * 0.19, yb - bh - 80 * kf, bw * 0.38, 80 * kf);
-          g.fillStyle = "#dc2626"; g.beginPath(); g.moveTo(p.x - bw * 0.23, yb - bh - 80 * kf); g.lineTo(p.x, yb - bh - 135 * kf); g.lineTo(p.x + bw * 0.23, yb - bh - 80 * kf); g.closePath(); g.fill();
-          g.fillStyle = "#7f1d1d"; g.fillRect(p.x - bw * 0.15, yb - bh - 72 * kf, bw * 0.3, 26 * kf);
-          g.fillStyle = "#fff"; g.font = `bold ${19 * kf}px Fredoka, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("SEKOLAH", p.x, yb - bh - 59 * kf);
-          g.fillStyle = "#64748b"; g.fillRect(p.x - 1.5 * kf, yb - bh - 200 * kf, 3 * kf, 66 * kf);
-          const fw = Math.sin(tick / 6) * 3 * kf;
-          g.fillStyle = "#dc2626"; g.fillRect(p.x + 1.5 * kf, yb - bh - 200 * kf, 34 * kf, 11 * kf + fw * 0.3);
-          g.fillStyle = "#fff"; g.fillRect(p.x + 1.5 * kf, yb - bh - 189 * kf, 34 * kf, 11 * kf - fw * 0.3);
-          for (const side of [-1, 1]) for (let n = 0; n < 3; n++) {
-            const wx = p.x + side * (bw * 0.26 + n * bw * 0.075) - 9 * kf;
-            for (let r = 0; r < 2; r++) { g.fillStyle = "#7dd3fc"; g.fillRect(wx, yb - bh * 0.9 + r * bh * 0.38, 18 * kf, bh * 0.26); g.fillStyle = "#0369a1"; g.fillRect(wx + 8 * kf, yb - bh * 0.9 + r * bh * 0.38, 2 * kf, bh * 0.26); }
-          }
-          const dw = LW * 0.95 * p.f;
-          g.fillStyle = "#7c2d12"; g.fillRect(p.x - dw / 2, yb - bh * 0.52, dw, bh * 0.52);
-          g.fillStyle = "#fbbf24"; g.fillRect(p.x - 1 * kf, yb - bh * 0.52, 2 * kf, bh * 0.52);
-          g.fillStyle = "#94a3b8"; g.fillRect(p.x - dw * 0.7, yb - 6 * kf, dw * 1.4, 6 * kf);
-        } else if (it.ty === "s") {
-          const i = it.i, s = it.o, p = proj(d, s.lane), kf = k * p.f, opened = evalBlockOpened[i], fin = i === 7;
-          const sy = p.y - 62 * kf + Math.sin(tick / 20 + i) * 4 * kf;
-          g.save(); g.translate(p.x, sy);
-          g.shadowColor = opened ? "transparent" : (fin ? "#ef4444" : "#facc15"); g.shadowBlur = 24;
-          g.fillStyle = opened ? "#cbd5e1" : (fin ? "#ef4444" : "#facc15");
-          g.beginPath(); for (let q = 0; q < 10; q++) { const r = (q % 2 ? 18 : 40) * kf, an = q * Math.PI / 5 - Math.PI / 2; g.lineTo(Math.cos(an) * r, Math.sin(an) * r); } g.closePath(); g.fill();
-          g.shadowBlur = 0; g.fillStyle = opened ? "#0f172a" : "#7c2d12"; g.font = `bold ${20 * kf}px Fredoka, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle";
-          g.fillText(opened ? SILA_BADGES[i] : (fin ? "🏫" : i + 1), 0, 2 * kf);
-          g.font = `bold ${11 * kf}px Fredoka, sans-serif`; g.fillStyle = "#fff"; g.fillText(fin ? "SEKOLAH" : `MISI ${i + 1}`, 0, 54 * kf); 
-          if (!opened && i === evalCurrentPos && d < 700) {
-            g.fillStyle = "rgba(15,23,42,.85)"; g.fillRect(-84 * kf, -86 * kf, 168 * kf, 24 * kf);
-            g.fillStyle = "#fde047"; g.font = `bold ${12 * kf}px Fredoka, sans-serif`; g.fillText("🎯 Pindah ke jalur ini!", 0, -73 * kf);
-          }
-          g.restore();
-        } else if (it.ty === "h") {
-          g.globalAlpha = 1;
-          const hjh = jumpH * k;
-          g.fillStyle = "rgba(0,0,0,.25)"; g.beginPath(); g.ellipse(hs.x, hs.y + 4 * k, 30 * k * (1 - Math.min(0.5, jumpH / 250)), 8 * k, 0, 0, 7); g.fill();
-          if (!hurtBlink) drawRunner(g, hs.x, hs.y - hjh, k * 0.78);
-        }
-        g.globalAlpha = 1;
-      });
-
-      pops = pops.filter(p => p.life-- > 0);
-      pops.forEach(p => { g.fillStyle = `rgba(${p.color || "180,83,9"},${p.life / p.max})`; g.font = `bold ${20 * k}px Fredoka, sans-serif`; g.textAlign = "center"; g.textBaseline = "alphabetic"; g.fillText(p.text, p.x, p.y - (p.max - p.life) * 1.2); });
-      sparks = sparks.filter(p => p.life-- > 0);
-      sparks.forEach(p => { p.x += p.vx; p.y += p.vy; if (!p.c) p.vy += 0.2; g.fillStyle = `rgba(${p.c || "250,204,21"},${p.life / 40})`; g.beginPath(); g.arc(p.x, p.y, 4 * k, 0, 7); g.fill(); });
-      // jalur kemajuan misi (kanan)
-      const tx = W - 16, ty0 = H * 0.12, ty1 = H * 0.6;
-      g.strokeStyle = "rgba(255,255,255,.7)"; g.lineWidth = 3; g.beginPath(); g.moveTo(tx, ty0); g.lineTo(tx, ty1); g.stroke();
-      for (let i = 0; i < 8; i++) {
-        const y = ty1 - ((i + 1) * SP / TOTAL_DIST) * (ty1 - ty0);
-        g.fillStyle = evalBlockOpened[i] ? "#10b981" : "#fff"; g.strokeStyle = "#0f172a"; g.lineWidth = 1.5;
-        g.beginPath(); g.arc(tx, y, 6, 0, 7); g.fill(); g.stroke();
-      }
-      g.fillStyle = "#facc15"; g.beginPath(); g.arc(tx, ty1 - t * (ty1 - ty0), 8, 0, 7); g.fill(); g.strokeStyle = "#b45309"; g.lineWidth = 2; g.stroke();
-      if (flightStarted && countdown > 0) {
-        g.fillStyle = "rgba(15,23,42,.35)"; g.fillRect(0, 0, W, H);
-        g.fillStyle = "#fde047"; g.strokeStyle = "#7c2d12"; g.lineWidth = 6 * k; g.font = `bold ${120 * k}px Fredoka, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle";
-        const num = Math.ceil(countdown / 60); g.strokeText(num, W / 2, H * 0.4); g.fillText(num, W / 2, H * 0.4);
-      } else if (flightStarted && resumeDelay > 0 && !modalOpen) {
-        g.fillStyle = "#fff"; g.strokeStyle = "#0f172a"; g.lineWidth = 5 * k; g.font = `bold ${38 * k}px Fredoka, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle";
-        g.strokeText("Siap berlari lagi!", W / 2, H * 0.4); g.fillText("Siap berlari lagi!", W / 2, H * 0.4);
-      }
-      g.fillStyle = "rgba(15,23,42,.7)"; g.fillRect(8, 8, 96, 26);
-      g.fillStyle = "#fff"; g.font = "bold 13px Fredoka, sans-serif"; g.textAlign = "left"; g.textBaseline = "middle"; g.fillText(`🏃 ${Math.round(dist / 10)} m`, 16, 21);
-      g.fillStyle = "rgba(15,23,42,.7)"; g.fillRect(8, 38, 96, 24); g.fillStyle = sf > 1.5 ? "#fde047" : "#fff"; g.fillText(`⚡ Cepat x${sf.toFixed(1)}`, 16, 50);
-      g.restore();
-    }
-    window.addEventListener("keydown", e => {
-      const tg = e.target && e.target.tagName;
-      if (tg === "INPUT" || tg === "TEXTAREA" || tg === "SELECT") return;
-      if (currentPage !== 12 || !evalGameStarted || e.repeat) return;
-      if (e.code === "ArrowLeft" || e.code === "KeyA") { moveLane(-1); e.preventDefault(); }
-      else if (e.code === "ArrowRight" || e.code === "KeyD") { moveLane(1); e.preventDefault(); }
-      else if (e.code === "ArrowUp" || e.code === "KeyW" || e.code === "Space") { doJump(); e.preventDefault(); }
-      else if (e.code === "ArrowDown" || e.code === "KeyS") { doSlide(); e.preventDefault(); }
-    });
-
-    function startEval3DGame() {
-      const nameVal = document.getElementById("evalStudentName")?.value.trim();
-      if (!nameVal) {
-        showToast("Tuliskan Nama Lengkapmu dulu sebelum memulai misi ya!", "bg-amber-600 text-white");
-        return;
-      }
-      evalGameStarted = true;
-      evalCurrentPos = 0;
-      document.getElementById("evalStartBox").classList.add("hidden");
-      document.getElementById("evalArenaBox").classList.remove("hidden");
-      document.getElementById("hudPlayerName").textContent = `${nameVal} (${document.getElementById("evalStudentClass")?.value || "IV B"})`;
-      initArena();
-      resizeThreeStage();
-      updateHud();
-      renderMissionMapBar();
-      playChime("win");
-    }
-
-    function onStarReached(i) {
-      if (evalBlockOpened[i]) return;
-      evalBlockOpened[i] = true;
-      evalQOpenedAt[i] = Date.now();
-      evalCoins += 10;
-      evalCurrentPos = Math.min(7, i + 1);
-      updateHud();
-      playChime("win");
-      const x = cv.width / 2 + stars[i].lane * laneW(), y = cv.height * 0.6;
-      pops.push({ x, y: y - 30, life: 55, max: 55, text: "+10 🪙" });
-      for (let n = 0; n < 26; n++) sparks.push({ x, y, vx: (Math.random() - .5) * 9, vy: (Math.random() - .8) * 9, life: 44 });
-      renderMissionMapBar();
-      openMissionModal(i);
-    }
-
-    function openMissionModal(i) {
-      modalMission = i; modalOpen = true;
-      const t = document.getElementById("modalTitle");
-      if (t) t.textContent = i === 7 ? "🏫 Misi Final • Sekolah" : `⭐ Misi ${i + 1} dari 8`;
-      renderMissionQuestionCard(i);
-      document.getElementById("missionModal").classList.remove("hidden");
-      const mc = document.getElementById("missionQuestionCard"); if (mc && mc.parentElement) mc.parentElement.scrollTop = 0;
-    }
-
-    function startFlight() {
-      if (flightStarted) return;
-      flightStarted = true; countdown = 180; resumeDelay = 0;
-      document.getElementById("flightStartOverlay")?.classList.add("hidden");
-      playChime("win");
-    }
-
-    function closeMissionModal() {
-      document.getElementById("missionModal")?.classList.add("hidden");
-      if (modalOpen) resumeDelay = 50;
-      modalOpen = false;
-    }
-
-    function tryCloseMissionModal() {
-      if (modalMission < 7 && !evalUserChoices[modalMission + 1]) {
-        showToast("Pilih satu jawaban dulu ya, baru kamu boleh berlari lagi!", "bg-amber-600 text-white");
-        return;
-      }
-      closeMissionModal();
-      playChime("jump");
-      renderMissionMapBar();
-    }
-
-    function reopenMission(idx) {
-      if (!evalGameStarted || modalOpen) return;
-      if (!evalBlockOpened[idx]) {
-        showToast(`Larikan karaktermu dulu sampai Bintang Misi ${idx + 1}!`, "bg-amber-600 text-white");
-        return;
-      }
-      openMissionModal(idx);
-    }
-
-    function renderMissionMapBar() {
-      const bar = document.getElementById("missionMapBar");
-      if (!bar) return;
-      bar.innerHTML = Array.from({ length: 8 }, (_, idx) => {
-        const isCurrent = idx === evalCurrentPos;
-        const isAnswered = idx < 7 ? Boolean(evalUserChoices[idx + 1]) : Boolean(evalEssayAnswers.tiaBukti && evalEssayAnswers.tiaAlasan && evalEssayAnswers.bayuBukti && evalEssayAnswers.bayuAlasan);
-        let style = evalBlockOpened[idx] ? "bg-amber-100 border-amber-400 text-amber-900" : "bg-white border-slate-200 text-slate-500";
-        let icon = evalBlockOpened[idx] ? "❓" : "🔒";
-        if (isAnswered) { style = "bg-emerald-500 border-emerald-600 text-white"; icon = SILA_BADGES[idx]; }
-        if (isCurrent && !evalBlockOpened[idx]) style += " ring-4 ring-amber-400";
-        return `
-          <button type="button" onclick="reopenMission(${idx})" class="btn-3d py-2 px-1 rounded-xl border-2 font-display font-bold text-[11px] sm:text-xs cursor-pointer flex flex-col items-center leading-tight ${style}">
-            <span class="text-base sm:text-lg">${icon}</span>
-            <span>${idx === 7 ? 'Final' : 'Misi ' + (idx + 1)}</span>
-          </button>
-        `;
-      }).join("");
-    }
-
-    function renderMissionQuestionCard(posIdx) {
-      const card = document.getElementById("missionQuestionCard");
-      if (!card) return;
-
-      // Soal Pilihan Ganda (Misi 1..7 -> No. 1..7)
-      if (posIdx < 7) {
-        const q = EVAL_QUESTIONS[posIdx];
+    function renderEvalQuestions() {
+      const box = document.getElementById("evalPgQuestions");
+      if (!box) return;
+      box.innerHTML = EVAL_QUESTIONS.filter(q => q.options).map(q => {
         const chosen = evalUserChoices[q.no] || "";
-        const elapsed = (Date.now() - (evalQOpenedAt[posIdx] || 0)) / 1000;
-        const rem = Math.max(0, BONUS_SECONDS - elapsed);
-        const showTimer = !chosen && rem > 0;
-        const letterColor = { A: "bg-sky-500", B: "bg-emerald-500", C: "bg-violet-500", D: "bg-rose-500" };
-        card.innerHTML = `
-          <div class="space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="px-3 py-1 rounded-full bg-red-100 text-red-700 font-display font-bold text-xs">${q.missionTitle} • Soal No. ${q.no}</span>
-              ${chosen ? `<span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs">🔒 Pilihan terkunci: ${chosen}</span>` : ''}
-            </div>
-            ${showTimer ? `
-              <div class="space-y-1">
-                <div class="flex justify-between text-[11px] font-bold text-amber-800"><span>⚡ Bonus Kilat: jawab cepat, dapat koin tambahan!</span><span>${BONUS_SECONDS} detik</span></div>
-                <div class="h-2.5 rounded-full bg-amber-100 overflow-hidden"><div id="bonusBar" style="width:${(rem / BONUS_SECONDS) * 100}%;transition:width ${rem}s linear" class="h-full bg-gradient-to-r from-amber-400 to-red-500 rounded-full"></div></div>
-              </div>` : ''}
-            <p class="font-bold text-base sm:text-lg text-slate-900 leading-relaxed">${q.no}. ${q.question}</p>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        return `
+          <div class="bg-white/95 rounded-3xl p-5 sm:p-6 shadow-sm border-2 ${chosen ? 'border-emerald-200' : 'border-slate-200'} space-y-3.5">
+            <p class="font-bold text-sm sm:text-base text-slate-900 leading-relaxed"><span class="inline-flex w-7 h-7 mr-1 rounded-lg bg-red-600 text-white font-display items-center justify-center text-sm align-middle">${q.no}</span> ${q.question}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               ${Object.entries(q.options).map(([letter, text]) => {
                 const active = chosen === letter;
                 return `
-                  <button type="button" onclick="chooseEvalOption(${q.no}, '${letter}')" class="btn-3d p-4 rounded-2xl border-2 text-left flex items-start gap-3 cursor-pointer ${active ? 'fx-pop bg-amber-100 border-amber-500 shadow-md' : 'bg-slate-50 hover:bg-amber-50/60 border-slate-200'}">
-                    <span class="w-9 h-9 rounded-xl ${active ? 'bg-amber-600' : letterColor[letter]} text-white font-display font-bold flex items-center justify-center shrink-0">${active ? '🔒' : letter}</span>
-                    <span class="text-xs sm:text-sm font-bold text-slate-800 pt-1.5">${text}</span>
-                  </button>
-                `;
+                  <button type="button" onclick="chooseEvalOption(${q.no}, '${letter}')" class="p-3.5 rounded-2xl border-2 text-left flex items-start gap-3 cursor-pointer transition ${active ? 'bg-amber-100 border-amber-500' : 'bg-slate-50 border-slate-200 hover:bg-amber-50 hover:border-amber-300'}">
+                    <span class="w-8 h-8 rounded-lg ${active ? 'bg-amber-600' : 'bg-slate-400'} text-white font-display font-bold flex items-center justify-center shrink-0">${letter}</span>
+                    <span class="text-xs sm:text-sm font-semibold text-slate-800 pt-1">${text}</span>
+                  </button>`;
               }).join("")}
             </div>
-            ${chosen ? `
-              <div class="fx-pop rounded-2xl bg-emerald-50 border-2 border-emerald-300 p-3 text-xs sm:text-sm font-bold text-emerald-900 flex flex-wrap items-center gap-x-3 gap-y-1">
-                <span>${CHEERS[q.no % CHEERS.length]}</span>
-                ${evalNotes[q.no] ? `<span class="px-2.5 py-0.5 rounded-full bg-amber-300 text-amber-950">${evalNotes[q.no]}</span>` : ''}
-              </div>` : ''}
-            <div class="flex justify-end pt-2">
-              <button type="button" onclick="tryCloseMissionModal()" class="btn-3d ${chosen ? 'fx-pulse bg-emerald-600 hover:bg-emerald-700 text-white' : 'bg-slate-200 text-slate-500'} px-5 py-3 rounded-2xl font-display font-bold text-xs sm:text-sm cursor-pointer">
-                ${chosen ? '🚀 Lanjut Berlari!' : 'Pilih satu jawaban dulu'}
-              </button>
-            </div>
-          </div>
-        `;
-        if (showTimer) requestAnimationFrame(() => requestAnimationFrame(() => {
-          const bar = document.getElementById("bonusBar"); if (bar) bar.style.width = "0%";
-        }));
-        return;
-      }
-
-      renderEssayCard(card);
-    }
-
-    function renderEssayCard(card) {
-      card.innerHTML = `
-        <div class="space-y-4">
-          <span class="px-3 py-1 rounded-full bg-yellow-200 text-amber-950 font-display font-bold text-xs">🏫 Misi Final #8 • Soal Uraian Analisis Cerita</span>
-          <div class="bg-amber-50 rounded-2xl p-4 border border-amber-200 text-xs sm:text-sm text-slate-800 leading-relaxed">
-            <strong>8. Perhatikan cerita berikut!</strong><br />
-            “Dalam musyawarah memilih ketua kelas, <strong>Tia</strong> berkata, <em>‘Pokoknya aku yang harus jadi ketua!’</em> sambil memotong pembicaraan temannya. Sementara itu, <strong>Bayu</strong> mendengarkan pendapat temannya sampai selesai dan menerima hasil suara terbanyak walaupun bukan pilihannya.”<br />
-            <span class="text-red-700 font-bold">Tentukan perilaku Tia dan Bayu: sesuai atau tidak sesuai dengan karakter para perumus Pancasila! Tentukan sesuai/tidak sesuai, sebutkan karakternya, lalu tulis bukti dari cerita dan alasanmu secara terpisah!</span>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
-            <!-- Analisis Tia -->
-            <div class="p-4 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-2.5">
-              <h4 class="font-display font-bold text-base text-rose-900">Analisis Tokoh 1: Tia</h4>
-              <select id="essayTiaStatus" onchange="syncEssayDraft()" class="w-full px-3 py-2 rounded-xl bg-white border border-rose-200 font-bold">
-                <option value="">-- Sesuai / Tidak Sesuai --</option>
-                <option value="Sesuai" ${evalEssayAnswers.tiaStatus === 'Sesuai' ? 'selected' : ''}>Sesuai</option>
-                <option value="Tidak Sesuai" ${evalEssayAnswers.tiaStatus === 'Tidak Sesuai' ? 'selected' : ''}>Tidak Sesuai</option>
-              </select>
-              <input type="text" id="essayTiaKarakter" oninput="syncEssayDraft()" value="${evalEssayAnswers.tiaKarakter}" placeholder="Karakter terkait..." class="w-full px-3 py-2 rounded-xl bg-white border border-rose-200" />
-              <label class="block text-[11px] font-extrabold uppercase tracking-wide text-rose-800">📖 Bukti dari cerita</label>
-              <textarea id="essayTiaBukti" oninput="syncEssayDraft()" rows="2" placeholder="Kutip perilaku Tia dalam cerita..." class="w-full px-3 py-2 rounded-xl bg-white border border-rose-200">${evalEssayAnswers.tiaBukti}</textarea>
-              <label class="block text-[11px] font-extrabold uppercase tracking-wide text-rose-800">💭 Alasan</label>
-              <textarea id="essayTiaAlasan" oninput="syncEssayDraft()" rows="2" placeholder="Mengapa perilaku Tia sesuai / tidak sesuai?" class="w-full px-3 py-2 rounded-xl bg-white border border-rose-200">${evalEssayAnswers.tiaAlasan}</textarea>
-            </div>
-
-            <!-- Analisis Bayu -->
-            <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2.5">
-              <h4 class="font-display font-bold text-base text-emerald-900">Analisis Tokoh 2: Bayu</h4>
-              <select id="essayBayuStatus" onchange="syncEssayDraft()" class="w-full px-3 py-2 rounded-xl bg-white border border-emerald-200 font-bold">
-                <option value="">-- Sesuai / Tidak Sesuai --</option>
-                <option value="Sesuai" ${evalEssayAnswers.bayuStatus === 'Sesuai' ? 'selected' : ''}>Sesuai</option>
-                <option value="Tidak Sesuai" ${evalEssayAnswers.bayuStatus === 'Tidak Sesuai' ? 'selected' : ''}>Tidak Sesuai</option>
-              </select>
-              <input type="text" id="essayBayuKarakter" oninput="syncEssayDraft()" value="${evalEssayAnswers.bayuKarakter}" placeholder="Karakter terkait..." class="w-full px-3 py-2 rounded-xl bg-white border border-emerald-200" />
-              <label class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-800">📖 Bukti dari cerita</label>
-              <textarea id="essayBayuBukti" oninput="syncEssayDraft()" rows="2" placeholder="Kutip perilaku Bayu dalam cerita..." class="w-full px-3 py-2 rounded-xl bg-white border border-emerald-200">${evalEssayAnswers.bayuBukti}</textarea>
-              <label class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-800">💭 Alasan</label>
-              <textarea id="essayBayuAlasan" oninput="syncEssayDraft()" rows="2" placeholder="Mengapa perilaku Bayu sesuai / tidak sesuai?" class="w-full px-3 py-2 rounded-xl bg-white border border-emerald-200">${evalEssayAnswers.bayuAlasan}</textarea>
-            </div>
-          </div>
-
-          <div class="flex justify-end pt-2">
-            <button type="button" onclick="finishEvaluation()" class="btn-3d px-6 py-3 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-display font-bold text-sm sm:text-base shadow-md cursor-pointer">
-              🏁 Selesaikan & Kumpulkan Semua Jawaban!
-            </button>
-          </div>
-        </div>
-      `;
+          </div>`;
+      }).join("");
     }
 
     function chooseEvalOption(qNo, letter) {
-      const first = !evalUserChoices[qNo];
       evalUserChoices[qNo] = letter;
-      if (first) {
-        const elapsed = (Date.now() - (evalQOpenedAt[qNo - 1] || 0)) / 1000;
-        if (elapsed <= BONUS_SECONDS) {
-          evalStreak++;
-          const bonus = 5 + 2 * (evalStreak - 1);
-          evalCoins += bonus;
-          evalNotes[qNo] = `⚡ Bonus Kilat +${bonus} koin${evalStreak > 1 ? ` • Combo x${evalStreak} 🔥` : ''}`;
-          playChime("coin");
-        } else {
-          evalStreak = 0;
-          evalNotes[qNo] = "";
-        }
-        if (cv) {
-          const by = cv.height * 0.62;
-          for (let i = 0; i < 20; i++) sparks.push({ x: cv.width / 2 + laneX * laneW(), y: by, vx: (Math.random() - .5) * 8, vy: (Math.random() - 1) * 6, life: 40 });
-        }
-      }
-      updateHud();
+      renderEvalQuestions();
       updateAnsweredHud();
-      renderMissionMapBar();
-      renderMissionQuestionCard(qNo - 1);
       playChime("click");
     }
 
@@ -2894,12 +2287,23 @@
     function updateAnsweredHud() {
       const pgCount = Object.keys(evalUserChoices).length;
       const essayDone = (evalEssayAnswers.tiaBukti.trim() && evalEssayAnswers.tiaAlasan.trim() && evalEssayAnswers.bayuBukti.trim() && evalEssayAnswers.bayuAlasan.trim()) ? 1 : 0;
-      const hud = document.getElementById("hudAnswered");
+      const hud = document.getElementById("evalProgress");
       if (hud) hud.textContent = `✅ Terjawab: ${pgCount + essayDone} / 8`;
     }
 
+    renderEvalQuestions();
+
     function finishEvaluation() {
       syncEssayDraft();
+      if (evalSubmitted) {
+        showToast("Jawabanmu sudah dikumpulkan. Terima kasih!", "bg-slate-800 text-white");
+        return;
+      }
+      if (!document.getElementById("evalStudentName")?.value.trim()) {
+        showToast("Tuliskan Nama Lengkapmu dulu ya!", "bg-amber-600 text-white");
+        document.getElementById("evalStudentName")?.scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
       const unanswered = [];
       for (let i = 1; i <= 7; i++) {
         if (!evalUserChoices[i]) unanswered.push(i);
@@ -2942,11 +2346,8 @@
       document.getElementById("evalResultSummary").classList.remove("hidden");
       document.getElementById("evalStudentReceipt").textContent = `Nama: ${studentName} • Kelas: ${studentClass} • Waktu: ${record.timestamp}`;
       document.getElementById("evalPgScoreText").textContent = `${pgScore} / 70`;
-      const rw = document.getElementById("evalRewardText");
-      if (rw) rw.textContent = `🏅 Gelar: ${getRank()} • 🪙 ${evalCoins} koin • ⚡ Rintangan dihindari: ${evalDodged} dari ${obstacles.length}`;
 
-      closeMissionModal();
-      evalFinished = true;
+      evalSubmitted = true;
       playChime("win");
       launchConfetti();
       setTimeout(() => document.getElementById("evalResultSummary")?.scrollIntoView({ behavior: "smooth", block: "start" }), 200);
